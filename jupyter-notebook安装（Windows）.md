@@ -11,4 +11,6 @@
 ->cmd中输入```jupyter notebook --generate-config```  
 ![1666062785711](https://user-images.githubusercontent.com/111267568/196327043-4d8c4670-1f76-40ad-81d2-84dafbf33e98.png)  
 ->按照上面给出的路径打开相关的配置文件，找到```#c.NotebookApp.notebook_dir = ''```这行配置，将其修改为```c.NotebookApp.notebook_dir = 'E:\chzha\file\notebook'```，具体的目录根据自己进行创建；  
-->配置文件修改完成后，以后在jupyter notebook中写的代码都会保存在该目录下。现在重新启动jupyter notebook，就进入了新的工作目录。 
+->配置文件修改完成后，以后在jupyter notebook中写的代码都会保存在该目录下。现在重新启动jupyter notebook，就进入了新的工作目录。  
+![1666074738848](https://user-images.githubusercontent.com/111267568/196353152-73791ad2-b333-45b0-855f-7b96fe46a92e.png)
+ 
