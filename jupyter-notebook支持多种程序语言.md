@@ -32,7 +32,8 @@ bash Miniconda3-latest-Linux-x86_64.sh
 ![image](https://user-images.githubusercontent.com/111267568/196836055-1854cb96-2245-46f3-9e80-e00b611b88b1.png)  
 再输入```yes```进行初始化  
 ![image](https://user-images.githubusercontent.com/111267568/196836343-7a60fe03-d35f-4130-9944-ed093af3e67c.png)  
-安装完成，重启Ubuntu，会发现原来的用户名前面有一个（base），说明安装成功。
+安装完成，重启Ubuntu，会发现原来的用户名前面有一个（base），说明安装成功。  
+
 
 
   
