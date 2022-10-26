@@ -4,7 +4,7 @@
 ![image](https://user-images.githubusercontent.com/111267568/196370381-46b53f32-d954-479e-b8cf-7f823531d3d0.png)  
 然后在PowerShell中输入以下命令：```Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux```  
 ![image](https://user-images.githubusercontent.com/111267568/196370640-cc16d7be-145b-43cd-bec2-305e136b9d51.png)  
-出现提示后重启计算机
+出现提示后重启计算机  
 2）安装Linux发行版本  
 可以直接在Microsoft Store中下载安装Linux（Windows需要 16215 之后的版本），打开Microsoft Store搜索Linux，可以看到Windows提供了可以在Windows上运行的Linux  
 ![image](https://user-images.githubusercontent.com/111267568/196372014-b9b62b21-b7e8-4258-b268-78bf0f0b24ce.png)
@@ -33,6 +33,16 @@ bash Miniconda3-latest-Linux-x86_64.sh
 再输入```yes```进行初始化  
 ![image](https://user-images.githubusercontent.com/111267568/196836343-7a60fe03-d35f-4130-9944-ed093af3e67c.png)  
 安装完成，重启Ubuntu，会发现原来的用户名前面有一个（base），说明安装成功。  
+->**安装 Jupyter notebook**  
+```
+conda install jupyter
+```  
+安装完成后不会像Windows系统下那样会自动弹出界面，需要手动复制```http://localhost:xxxx/xxx```这行去浏览器进行打开，到此，jupyter安装完成了。  
+->**安装 xeus-cling**  
+```
+conda install xeus-cling -c conda-forge
+```  
+
 
 
 
